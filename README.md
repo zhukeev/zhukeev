@@ -4,7 +4,7 @@
   <img src="assets/banner-light.svg" width="720" alt="Argen Zhukeev. Flutter packages that feel native — and some that are.">
 </picture>
 
-Flutter engineer in Bishkek, Kyrgyzstan. I write open-source packages for the places where Flutter meets the platform: rendering and fragment shaders, FFI, camera plugins.
+Mobile engineer in Bishkek, Kyrgyzstan. I write open-source packages for the places where Flutter meets the platform: rendering and fragment shaders, FFI, camera plugins.
 
 ### Packages
 
