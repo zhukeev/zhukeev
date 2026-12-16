@@ -11,9 +11,9 @@ Flutter engineer in Bishkek, Kyrgyzstan. I write open-source packages for the pl
 - **[spoiler_widget][spoiler]** [![pub.dev version][spoiler-v]][spoiler-pub] [![likes on pub.dev][spoiler-likes]][spoiler-pub] [![downloads per month][spoiler-dm]][spoiler-pub]\
   The spoiler effect from Telegram for text, text fields and any widget: a particle cover with tap, hold, hover and scratch-off reveals, GPU rendering and custom fragment shaders. [Try the live demo](https://zhukeev.github.io/spoiler_widget/).
 - **[cupertino_grid][grid]** [![pub.dev version][grid-v]][grid-pub]\
-  The pinch-to-zoom grid from iOS Photos: the photo under your fingers stays under them while the cells morph between column counts, then the grid settles on the nearest one.
+  The pinch-to-zoom grid from iOS Photos: the photo under your fingers stays under them while the cells morph between column counts, then the grid settles on the nearest one. [How it was built][grid-article].
 - **[imagekit_ffi][imagekit]** [![pub.dev version][imagekit-v]][imagekit-pub]\
-  Image codecs for Dart and Flutter through native assets and FFI: JPEG, PNG and WebP on libjpeg-turbo, libpng and libwebp, with lossless JPEG transforms.
+  Image codecs and manipulations for Dart and Flutter through native assets and FFI: JPEG, PNG, WebP, GIF, AVIF, JPEG XL, TIFF, BMP and QOI, with animation, lossless JPEG transforms, and resize, rotate, flip and crop in native memory.
 - **[camera_frame][camera]** [![pub.dev version][camera-v]][camera-pub]\
   Flutter's `camera` plugin with drop-in additions for computer vision, kept in step with upstream: save the current preview frame as a JPEG without pausing the camera, and cap the rate of streamed frames.
 - **[symbolize][symbolize]** [![pub.dev version][symbolize-v]][symbolize-pub]\
@@ -25,11 +25,11 @@ Torch strength control for Flutter's official `camera` plugin: a [proposal](http
 
 ### Writing
 
-[Когда важна каждая миллисекунда: оптимизация съёмки для CV и AR](https://habr.com/ru/companies/2gis/articles/958550/) (Habr, in Russian). How a Flutter app got steady, low-latency frame capture for computer vision and AR, going from `RepaintBoundary` to native processing in C and Java. Written with Ruslan Tsitser for the 2GIS blog; `camera_frame` came out of this work.
+- [Rebuilding the Apple Photos Grid in Flutter: From a Pinch Gesture to a Mathematical Model][grid-article] (Medium). How cupertino_grid works: logarithmic zoom, one shared lattice instead of per-tile animations, focal-point anchoring, and separate timing for reflow and crossfade.
+- [Когда важна каждая миллисекунда: оптимизация съёмки для CV и AR](https://habr.com/ru/companies/2gis/articles/958550/) (Habr, in Russian). How a Flutter app got steady, low-latency frame capture for computer vision and AR, going from `RepaintBoundary` to native processing in C and Java. Written with Ruslan Tsitser for the 2GIS blog; `camera_frame` came out of this work.
 
 ### Now
 
-- More codecs for imagekit_ffi: GIF, AVIF, JPEG XL, TIFF, BMP and QOI.
 - An interactive map of Flutter's internals.
 - Flutter engine startup time on iOS.
 
@@ -45,6 +45,7 @@ Torch strength control for Flutter's official `camera` plugin: a [proposal](http
 [grid]: https://github.com/zhukeev/cupertino_grid
 [grid-pub]: https://pub.dev/packages/cupertino_grid
 [grid-v]: https://img.shields.io/pub/v/cupertino_grid?color=blue
+[grid-article]: https://medium.com/@zhukeev/rebuilding-the-apple-photos-grid-in-flutter-from-a-pinch-gesture-to-a-mathematical-model-b3ad900cd6c1
 [imagekit]: https://github.com/zhukeev/imagekit_ffi
 [imagekit-pub]: https://pub.dev/packages/imagekit_ffi
 [imagekit-v]: https://img.shields.io/pub/v/imagekit_ffi?color=blue
